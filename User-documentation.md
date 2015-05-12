@@ -178,7 +178,7 @@ Control servers is specified within the XIG configuration file's
 
 If you'd like to send data to an XBee from anywhere in the world, you
 may use the Device Cloud RCI service to do so.  After you've created a free
-[Developer Zone](http://www.etherios.com/products/devicecloud/developerzone) account and associated your ConnectPort gateway you can use the "API Explorer" section of Device Cloud
+[Developer Zone](http://www.digi.com/cloud-overview) account and associated your ConnectPort gateway you can use the "API Explorer" section of Device Cloud
 to send messages to XBees.
 
 Once you're in the "API Explorer" click "SCI Targets" and use
@@ -322,7 +322,7 @@ Need a place to stash your data?  You can configure the XIG to automatically
 decode XBee sample packets or specially formatted serial strings and upload them
 to Device Cloud.  Once on Device Cloud you can retrieve the data by fetching
 
-> http://login.etherios.com/ws/DataStream
+> https://devicecloud.digi.com/ws/DataStream
 
 Data will be returned in the following format:
 
@@ -377,11 +377,11 @@ the XBee network.
 
 You can retrieve historical data and perform analytical queries by fetching
 
-> http://login.etherios.com/ws/DataStream_/streamId_
+> https://devicecloud.digi.com/ws/DataStream_/streamId_
 
 For example:
 
-> http://login.etherios.com/ws/DataPoint/dia/channel/00000000-00000000-00409DFF-FF3DA1BE/XBee_112233/AD0
+> https://devicecloud.digi.com/ws/DataPoint/dia/channel/00000000-00000000-00409DFF-FF3DA1BE/XBee_112233/AD0
 
 This will fetch all historical data associated with the AD0 channel of XBee\_112233:
 
@@ -417,7 +417,7 @@ This will fetch all historical data associated with the AD0 channel of XBee\_112
 
 If you don't want all of the data and would rather receive hourly averages, you can modify the query the following way:
 
-> http://login.etherios.com/ws/DataPoint/dia/channel/00000000-00000000-00409DFF-FF3DA1BE/sensor0/light?rollupInterval=hour&rollupMethod=average
+> http://devicecloud.digi.com/ws/DataPoint/dia/channel/00000000-00000000-00409DFF-FF3DA1BE/sensor0/light?rollupInterval=hour&rollupMethod=average
 
 It's also possible to get data pushed to your web application via HTTP.  For more information on this feature please see [Device Cloud Web Service Programmers Guide](http://ftp1.digi.com/support/documentation/90002008_G.pdf) and refer to the section on the Device Cloud Monitor API.
 
