@@ -1,8 +1,8 @@
 # Introduction #
 
-Did you know that you can turn on and off a remote XBee's I/O pins if you have your Digi ConnectPort gateway connected to the free [Device Cloud](http://www.devicecloud.com) service?  Here's how:
+Did you know that you can turn on and off a remote XBee's I/O pins if you have your Digi ConnectPort gateway connected to the free [Device Cloud](http://www.digi.com/cloud-overview) service?  Here's how:
 
-  1. Create a [DeveloperZone account](http://www.etherios.com/products/devicecloud/developerzone).
+  1. Create a [DeveloperZone account](http://www.digi.com/cloud-overview).
   1. Under Device Cloud's "Devices" section use the plus button to connect your ConnectPort gateway to the Device Cloud platform, note your device's id (e.g. 00409DFF-FF3D7062)
   1. Click on the "Web Services" section
   1. From the examples drop-down select Examples->SCI->Python Callback
