@@ -12,8 +12,8 @@ on and configured to access the Internet (by following Digi's
 ConnectPort X Getting Started Guide or Rob Faludi's book, [Building Wireless Sensor Networks](http://faludi.com/bwsn/)).  Next you must transfer the XIG application to the gateway and enable it to auto-start.  This may be done through the Device Cloud Management Portal. Here's how:
 
   1. Open a web-browser and navigate to [Device Cloud Developer Zone]
-(https://devicecloud.digi.com/products)
-  1. Click on the "Sign Up Now" button, and create a new Device Cloud developer account
+(https://devicecloud.digi.com/login.do)
+  1. Click on the "Sign Up" button, and create a new Device Cloud developer account
   1. Log in to your new Device Cloud account and click on the "Devices" link from the menu on the left side of the page
   1. Ensure your Digi ConnectPort X gateway is powered on and connected to the same network as your computer
   1. On the Device Cloud site, click the "Add Devices" button on the Device toolbar.  Your gateway will be discovered by Device Cloud.  Select your gateway and then click the "OK" button.
