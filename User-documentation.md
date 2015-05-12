@@ -4,8 +4,6 @@
 
 by Rob Faludi (http://faludi.com), Jordan Husney (http://jordan.husney.com), Michael Sutherland (http://digi.com), Francisco Gil Martinez (http://digi.com) & Ted Hayes (http://log.liminastudio.com)
 
-NOTE: "iDigi" was [rebranded](http://www.digi.com/news/pressrelease?prid=856) "Device Cloud by Etherios" in April of 2013.
-
 
 
 ## I. INTRODUCTION ##
