@@ -47,7 +47,7 @@ Software Installation:
 
 ## II. Device Cloud SETUP ##
 
-  1. [Create a FREE account](http://www.etherios.com/products/devicecloud/developerzone) on Device Cloud.
+  1. [Create a FREE account](http://www.digi.com/cloud-overview) on Device Cloud.
   1. [Log in](https://login.etherios.com) to your new account.
   1. Select the Devices tab, to see the Devices panel: ![http://faludi.com/xig/images/XIG_iDigi_Manager_Pro_tab.png](http://faludi.com/xig/images/XIG_iDigi_Manager_Pro_tab.png)
   1. Click on Add Devices: ![http://faludi.com/xig/images/XIG_iDigi_Add_Devices_button.png](http://faludi.com/xig/images/XIG_iDigi_Add_Devices_button.png)
