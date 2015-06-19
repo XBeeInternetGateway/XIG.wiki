@@ -4,7 +4,7 @@
 * [Linux](https://github.com/Txisko/xig/wiki/Linux-installation)
 * [Windows](https://github.com/Txisko/xig/wiki/Windows-installation)
 
-## Documentation
+### Documentation
  * [User Documentation] (https://github.com/Txisko/xig/wiki/user-documentation)
 
 ### Video Tutorial
