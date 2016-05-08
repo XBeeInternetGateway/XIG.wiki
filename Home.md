@@ -14,20 +14,21 @@
 </li><li>open source license, free software<br>
 </li><li>runs on Mac/Windows/Linux computers, or for a dedicated gateway, try the ConnectPort platform</li></ul>
 
-<h3>Tutorials</h3>
-
-<h4>Installation</h4>
+<h3>Installation</h3>
 * [MAC OS](https://github.com/XBeeInternetGateway/XIG/wiki/Macintosh-installation)
 * [Linux](https://github.com/XBeeInternetGateway/XIG/wiki/Linux-installation)
 * [Windows](https://github.com/XBeeInternetGateway/XIG/wiki/Windows-installation)
 
-<h4>Documentation</h4>
+<h3>Documentation</h3>
  * [User Documentation] (https://github.com/XBeeInternetGateway/XIG/wiki/user-documentation)
 
-<h4>Video Tutorial</h4>
+<h3>Video Tutorial</h3>
 * [Getting started](https://github.com/XBeeInternetGateway/XIG/wiki/Getting-Started-%5BVideo%5D) 
 * [Sending IO samples to Device Cloud](https://github.com/XBeeInternetGateway/XIG/wiki/Sending-IO-samples-to-Device-Cloud) 
 * [Remote AT Commands](https://github.com/XBeeInternetGateway/XIG/wiki/Remote-At-Commands-%5BVideo%5D)
+
+<h3>More Help</h3>
+* See the right-hand sidebar on this page for additional documentation and tech notes.
 
 <p>&nbsp;</p>
 <table><thead><th> Rob Faludi's book <a href='http://www.faludi.com/bwsn/'>Building Wireless Sensor Networks</a> features an entire chapter covering the XIG and ConnectPort in detail, including a complete example project to get you started. </th><th> <a href='http://www.faludi.com/bwsn'><img src='http://faludi.com/bwsn_book/images/bldg_wrlss_sens_ntwk_faludi_icon_cover.gif'> </th></thead><tbody>
