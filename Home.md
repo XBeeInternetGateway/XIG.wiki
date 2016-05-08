@@ -28,7 +28,7 @@
 * [Remote AT Commands](https://github.com/XBeeInternetGateway/XIG/wiki/Remote-At-Commands-%5BVideo%5D)
 
 <h3>More Help</h3>
-* See the right-hand sidebar on this page for additional documentation and tech notes.
+* See the ▼ **Pages** list on the right-hand sidebar above for more documentation and tech notes.
 
 <p>&nbsp;</p>
 <table><thead><th> Rob Faludi's book <a href='http://www.faludi.com/bwsn/'>Building Wireless Sensor Networks</a> features an entire chapter covering the XIG and ConnectPort in detail, including a complete example project to get you started. </th><th> <a href='http://www.faludi.com/bwsn'><img src='http://faludi.com/bwsn_book/images/bldg_wrlss_sens_ntwk_faludi_icon_cover.gif'> </th></thead><tbody>
