@@ -14,7 +14,22 @@
 </li><li>open source license, free software<br>
 </li><li>runs on Mac/Windows/Linux computers, or for a dedicated gateway, try the ConnectPort platform</li></ul>
 
+<h3>Tutorials</h3>
 
+<h4>Installation</h4>
+* [MAC OS](https://github.com/XBeeInternetGateway/XIG/wiki/Macintosh-installation)
+* [Linux](https://github.com/XBeeInternetGateway/XIG/wiki/Linux-installation)
+* [Windows](https://github.com/XBeeInternetGateway/XIG/wiki/Windows-installation)
+
+<h4>Documentation</h4>
+ * [User Documentation] (https://github.com/XBeeInternetGateway/XIG/wiki/user-documentation)
+
+<h4>Video Tutorial</h4>
+* [Getting started](https://github.com/XBeeInternetGateway/XIG/wiki/Getting-Started-%5BVideo%5D) 
+* [Sending IO samples to Device Cloud](https://github.com/XBeeInternetGateway/XIG/wiki/Sending-IO-samples-to-Device-Cloud) 
+* [Remote AT Commands](https://github.com/XBeeInternetGateway/XIG/wiki/Remote-At-Commands-%5BVideo%5D)
+
+<p>&nbsp;</p>
 <table><thead><th> Rob Faludi's book <a href='http://www.faludi.com/bwsn/'>Building Wireless Sensor Networks</a> features an entire chapter covering the XIG and ConnectPort in detail, including a complete example project to get you started. </th><th> <a href='http://www.faludi.com/bwsn'><img src='http://faludi.com/bwsn_book/images/bldg_wrlss_sens_ntwk_faludi_icon_cover.gif'> </th></thead><tbody>
 <tr><td> Check out the cool <a href='http://blog.makezine.com/archive/2011/03/networked-on-air-light-for-streaming-broadcasters.html'>Networked On-air Light</a> that Make Magazine created! </td><td> <img src='http://farm6.staticflickr.com/5018/5495709129_37f169d564_s.jpg'> </td></tr></tbody></table>
 
